@@ -165,10 +165,7 @@ const server = createServer(async (req, res) => {
     return;
   }
   if (APP_PASSWORD && req.method === "POST" && (req.url ?? "").split("?")[0] === "/login") {
-    if (!sameOrigin(req)) {
-      res.writeHead(403).end("Forbidden");
-      return;
-    }
+    // Без проверки Origin: при Referrer-Policy no-referrer браузер шлёт форму с Origin: null
     const form = new URLSearchParams(await readBody(req).catch(() => ""));
     const rawNext = form.get("next") ?? "/";
     const next = rawNext.startsWith("/") && !rawNext.startsWith("//") ? rawNext : "/";
