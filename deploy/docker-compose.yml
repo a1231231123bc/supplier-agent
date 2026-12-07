@@ -1,0 +1,52 @@
+# Прототип на VPS рядом с SearXNG. Секреты (LLM_API_KEY, APP_PASSWORD, TUNNEL_HOST/PORT) в deploy/.env
+# на сервере, ключ туннеля в deploy/tunnel/. Ничего из этого не в репозитории.
+services:
+  app:
+    build: ..
+    container_name: supplier-agent
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - HOST=0.0.0.0
+      - PORT=3000
+      - SEARCH_PROVIDER=searxng
+      - SEARXNG_URL=http://searxng:8080
+    ports:
+      - "127.0.0.1:3060:3000"
+    networks: [searxng, llm]
+    depends_on: [openai-tunnel]
+    mem_limit: 512m
+
+  # OpenAI не отвечает российским IP. Этот контейнер держит SSH-туннель до зарубежного VPS
+  # и в сети llm называется api.openai.com: TLS идёт насквозь до OpenAI, туннель ключ не видит.
+  # На зарубежном сервере ключ ограничен: только с IP этого VPS и только проброс на api.openai.com:443.
+  openai-tunnel:
+    image: alpine:3.20
+    container_name: supplier-agent-openai-tunnel
+    restart: unless-stopped
+    command:
+      - sh
+      - -c
+      - >-
+        apk add --no-cache openssh-client >/dev/null &&
+        while true; do
+        ssh -N -i /tunnel/id_ed25519 -p "$${TUNNEL_PORT}"
+        -o UserKnownHostsFile=/tunnel/known_hosts -o StrictHostKeyChecking=yes
+        -o ServerAliveInterval=30 -o ExitOnForwardFailure=yes
+        -L 0.0.0.0:443:api.openai.com:443 "oaitunnel@$${TUNNEL_HOST}";
+        sleep 5; done
+    environment:
+      - TUNNEL_HOST=${TUNNEL_HOST}
+      - TUNNEL_PORT=${TUNNEL_PORT}
+    volumes:
+      - ./tunnel:/tunnel:ro
+    networks:
+      llm:
+        aliases: [api.openai.com]
+    mem_limit: 64m
+
+networks:
+  searxng:
+    external: true
+    name: searxng_default
+  llm: {}

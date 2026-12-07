@@ -1,0 +1,733 @@
+{
+ "request": {
+  "product": "сыр",
+  "region": "Свердловская область",
+  "volume": "50 кг в неделю"
+ },
+ "queries": [
+  "сыр оптом Екатеринбург",
+  "производитель сыр для HoReCa Екатеринбург",
+  "оптовый поставщик сыр Свердловская область",
+  "сыр для юрлиц Нижний Тагил",
+  "оптовый поставщик сыр Первоуральск",
+  "сыр оптом Каменск-Уральский",
+  "сыр производитель Екатеринбург",
+  "сыр оптом Свердловская область"
+ ],
+ "suppliers": [
+  {
+   "name": "ООО «СОБОЛЕВ СЫР»",
+   "site": "sobolevcheese.ru",
+   "summary": "Уральская сыроварня, производящая выдержанные фермерские сыры с оптовыми продажами по России.",
+   "fields": {
+    "products": {
+     "value": "Чеддер (разной выдержки), Стилтон (Дольче и Пиканте), Малахит, козий Чеддер, Соболевский, Шевр, Грюйер, Раклет",
+     "quote": "Мы варим сыр для тех, кто не готов на компромиссы Доставка по стране Корпоративные подарки по РФ Более 40 сортов сыра Подарочные наборы Гастрономия Сырные тарелки Лидеры продаж сыроварни 0% Сыр Чеддер Традиционный бандажированный выдержанный «Чеддер».",
+     "sourceUrl": null,
+     "verified": false
+    },
+    "minOrder": {
+     "value": "от 15 000₽",
+     "quote": "Отправка в регионы — от 15 000 ₽ Минимальная сумма оптового заказа — от 15 000₽ в любой регион страны.",
+     "sourceUrl": "https://sobolevcheese-opt.ru/",
+     "verified": true
+    },
+    "price": {
+     "value": "от 2 000 ₽ за 1 кг (опт)",
+     "quote": "0% Сыр Чеддер 18 мес выдержки Выдержанный бандажированный твердый Чеддер 2 650 ₽ 2 650 ₽ / 1 кг",
+     "sourceUrl": "https://sobolevcheese-opt.ru/",
+     "verified": true
+    },
+    "delivery": {
+     "value": "доставка по России, от 15 000 ₽, бесплатная доставка по Екатеринбургу от 2 000 ₽",
+     "quote": "Отправка в регионы — от 15 000 ₽ Минимальная сумма оптового заказа — от 15 000₽ в любой регион страны.",
+     "sourceUrl": "https://sobolevcheese-opt.ru/",
+     "verified": true
+    },
+    "region": {
+     "value": "Россия, в том числе Свердловская область",
+     "quote": null,
+     "sourceUrl": null,
+     "verified": false
+    }
+   },
+   "contacts": {
+    "phones": [
+     "+73433517037",
+     "+79228697090",
+     "+79610810801",
+     "+79826276131"
+    ],
+    "emails": [
+     "oren@sobolevcheese.ru",
+     "sale@sobolevcheese.ru",
+     "marketing@sobolevcheese.ru",
+     "info@sobolevcheese.ru"
+    ],
+    "address": "Свердловская обл., Белоярский р-н, с. Малобрусянское, ул. Ленина, 13 В"
+   },
+   "sources": [
+    "https://sobolevcheese.ru/",
+    "https://sobolevcheese-opt.ru/",
+    "https://sobolevcheese.ru/delivery/",
+    "https://sobolevcheese.ru/contacts/"
+   ],
+   "score": 95,
+   "regionMatch": "local",
+   "wholesale": {
+    "status": "yes",
+    "quote": "Оптовые продажи сыров с сыроварни мы варим сыр для тех, кто не готов на компромиссы Оптовые продажи по России.",
+    "sourceUrl": "https://sobolevcheese-opt.ru/"
+   },
+   "extra": {
+    "haccp": {
+     "value": "внедрена международная система контроля качества ХАССП",
+     "quote": "На производстве внедрена международная система контроля качества ХАССП, позволяющая контролировать продукт на всех этапах производства и созревания.",
+     "sourceUrl": "https://sobolevcheese-opt.ru/",
+     "verified": true
+    }
+   },
+   "docs": [
+    {
+     "key": "mercury",
+     "label": "ВСД в «Меркурии»",
+     "required": true,
+     "why": "Продукция животного происхождения: без ВСД товар не принять",
+     "found": false
+    },
+    {
+     "key": "declaration",
+     "label": "Декларация ТР ТС / ЕАЭС",
+     "required": true,
+     "why": "Подтверждает безопасность продукции по ТР ТС",
+     "found": false
+    },
+    {
+     "key": "honestSign",
+     "label": "«Честный знак»",
+     "required": true,
+     "why": "Молочная продукция подлежит маркировке",
+     "found": false
+    },
+    {
+     "key": "haccp",
+     "label": "ХАССП",
+     "required": false,
+     "why": "Желательно: производство по принципам ХАССП",
+     "found": true
+    },
+    {
+     "key": "edo",
+     "label": "ЭДО",
+     "required": false,
+     "why": "Сети (в том числе Сушкоф и Жизньмарт) работают через ЭДО",
+     "found": false
+    }
+   ],
+   "requisites": {
+    "inn": "6670440784",
+    "ogrn": "1169658097190",
+    "sourceUrl": "https://sobolevcheese.ru/delivery/"
+   },
+   "pricePerKg": {
+    "value": 2000,
+    "from": "2 000 ₽ за кг"
+   },
+   "reason": "Имеет широкий ассортимент сыров и работает в Свердловской области, но высокая минимальная сумма заказа и нет документов."
+  },
+  {
+   "name": "ООО «СЕЛЛ-Сервис»",
+   "site": "ekaterinburg.sell-service.ru",
+   "summary": "Поставщик пищевых ингредиентов и продуктов, включая сыр и кисломолочные изделия, с оптовыми поставками и складами в Свердловской области.",
+   "fields": {
+    "products": {
+     "value": "сыр, кисломолочные изделия, какао-продукты, орехи, сухофрукты, ароматизаторы, красители, консерванты",
+     "quote": "Наши ингредиенты используются в производстве индустрий: ... Сыры и кисломолочные изделия ...",
+     "sourceUrl": "https://ekaterinburg.sell-service.ru/",
+     "verified": true
+    }
+   },
+   "contacts": {
+    "phones": [
+     "+73833884832",
+     "+79543535353",
+     "+74994954615",
+     "+73832278415"
+    ],
+    "emails": [
+     "info@sell-service.ru",
+     "ceo@sell-service.ru",
+     "msk@sell-service.ru",
+     "lao@sell-service.ru"
+    ],
+    "address": "г. Екатеринбург, ЕКАД 5 километр, стр. 6/2"
+   },
+   "sources": [
+    "https://ekaterinburg.sell-service.ru/",
+    "https://horeca.sell-service.ru/",
+    "https://ekaterinburg.sell-service.ru/contacts/",
+    "https://ekaterinburg.sell-service.ru/about/"
+   ],
+   "score": 67,
+   "regionMatch": "local",
+   "wholesale": {
+    "status": "yes",
+    "quote": "Орехи и сухофрукты оптом — отличный выбор для кондитерской продукции.",
+    "sourceUrl": "https://ekaterinburg.sell-service.ru/"
+   },
+   "extra": {},
+   "docs": [
+    {
+     "key": "mercury",
+     "label": "ВСД в «Меркурии»",
+     "required": true,
+     "why": "Продукция животного происхождения: без ВСД товар не принять",
+     "found": false
+    },
+    {
+     "key": "declaration",
+     "label": "Декларация ТР ТС / ЕАЭС",
+     "required": true,
+     "why": "Подтверждает безопасность продукции по ТР ТС",
+     "found": false
+    },
+    {
+     "key": "honestSign",
+     "label": "«Честный знак»",
+     "required": true,
+     "why": "Молочная продукция подлежит маркировке",
+     "found": false
+    },
+    {
+     "key": "haccp",
+     "label": "ХАССП",
+     "required": false,
+     "why": "Желательно: производство по принципам ХАССП",
+     "found": false
+    },
+    {
+     "key": "edo",
+     "label": "ЭДО",
+     "required": false,
+     "why": "Сети (в том числе Сушкоф и Жизньмарт) работают через ЭДО",
+     "found": false
+    }
+   ],
+   "requisites": {
+    "inn": "5406780551",
+    "ogrn": "1145476056461",
+    "sourceUrl": "https://ekaterinburg.sell-service.ru/contacts/"
+   },
+   "pricePerKg": null,
+   "reason": "Есть сыр и контакты, но отсутствуют данные о цене, минимальном заказе, документах и доставке."
+  },
+  {
+   "name": "ООО \"Наш Союз\"",
+   "site": "nash-souz.ru",
+   "summary": "Крупный оптовый дистрибьютор высококачественных продуктов питания, включая сыр, в Уральском регионе.",
+   "fields": {
+    "products": {
+     "value": "твердые, рассольные, сычужные и плавленые сыры",
+     "quote": "В ассортименте компании такие товары ежедневного потребления, как сырная (твердые, рассольные, сычужные и плавленые сыры) и мясная гастрономия",
+     "sourceUrl": "https://nash-souz.ru/about/",
+     "verified": true
+    }
+   },
+   "contacts": {
+    "phones": [
+     "+73433795590",
+     "+73433795592",
+     "+73433795593"
+    ],
+    "emails": [
+     "info@nash-souz.su"
+    ],
+    "address": "Свердловская область, г. Екатеринбург, пер. Никольский, 1, склад 33"
+   },
+   "sources": [
+    "https://nash-souz.ru/",
+    "https://nash-souz.ru/usloviya-sotrudnichestva/",
+    "https://nash-souz.ru/contacts/",
+    "https://nash-souz.ru/about/"
+   ],
+   "score": 64,
+   "regionMatch": "local",
+   "wholesale": {
+    "status": "yes",
+    "quote": "Крупный оптовый дистрибьютор Высококачественные продукты питания для торговых сетей, розничных магазинов и канала HoReCa в Уральском регионе.",
+    "sourceUrl": "https://nash-souz.ru/"
+   },
+   "extra": {},
+   "docs": [
+    {
+     "key": "mercury",
+     "label": "ВСД в «Меркурии»",
+     "required": true,
+     "why": "Продукция животного происхождения: без ВСД товар не принять",
+     "found": false
+    },
+    {
+     "key": "declaration",
+     "label": "Декларация ТР ТС / ЕАЭС",
+     "required": true,
+     "why": "Подтверждает безопасность продукции по ТР ТС",
+     "found": false
+    },
+    {
+     "key": "honestSign",
+     "label": "«Честный знак»",
+     "required": true,
+     "why": "Молочная продукция подлежит маркировке",
+     "found": false
+    },
+    {
+     "key": "haccp",
+     "label": "ХАССП",
+     "required": false,
+     "why": "Желательно: производство по принципам ХАССП",
+     "found": false
+    },
+    {
+     "key": "edo",
+     "label": "ЭДО",
+     "required": false,
+     "why": "Сети (в том числе Сушкоф и Жизньмарт) работают через ЭДО",
+     "found": false
+    }
+   ],
+   "requisites": {
+    "inn": null,
+    "ogrn": null,
+    "sourceUrl": null
+   },
+   "pricePerKg": null,
+   "reason": "Предлагает разные виды сыров и есть контакты, но нет информации о цене, минимальном заказе, документах и доставке."
+  },
+  {
+   "name": "ООО «Милко»",
+   "site": "milco.group",
+   "summary": "Производитель и поставщик молочной продукции оптом с доставкой по всей России, включая сыры различных видов.",
+   "fields": {
+    "products": {
+     "value": "российский, голландский, альпийский, тильзитер, маасдам, чеддер, пармезан, сливочный, мраморный, с карамелью",
+     "quote": "Каталог сыра оптом в Каменск-Уральском: сыр ГОСТ 45% и 50%. Выгодные цены от проверенных поставщиков и производителей в Каменск-Уральском.",
+     "sourceUrl": "https://milco.group/syr-optom-kamensk-uralskij",
+     "verified": true
+    },
+    "minOrder": {
+     "value": "от 600 кг",
+     "quote": "Минимальный заказ: Сыр – от 600 кг",
+     "sourceUrl": "https://milco.group/syr-optom-kamensk-uralskij",
+     "verified": true
+    },
+    "certificates": {
+     "value": "сертификаты и гарантия от производителей",
+     "quote": "Все товары сопровождаются сертификатами и гарантией от производителей.",
+     "sourceUrl": "https://milco.group/syr-optom-kamensk-uralskij",
+     "verified": true
+    },
+    "delivery": {
+     "value": "доставка по всей России",
+     "quote": "Заказывая сыр оптом у нас, вы получаете возможность доставки по всей России.",
+     "sourceUrl": "https://milco.group/syr-optom-kamensk-uralskij",
+     "verified": true
+    },
+    "region": {
+     "value": "Москва, Московская область, Санкт-Петербург, Новосибирск, Нижний Новгород, Ростов-на-Дону, Самара, Казань, Екатеринбург, Иркутск, Воронеж, Челябинск, Красноярск, Оренбург, Пермь, Омск, Краснодар, Курск и другие",
+     "quote": "Мы осуществляем доставку по всей России, в том числе в следующие города и регионы: Москва и Московская область Санкт-Петербург Новосибирск Нижний Новгород Ростов-на-Дону Самара Казань Екатеринбург Иркутск Воронеж Челябинск Красноярск Оренбург Пермь Омск Краснодар Курск",
+     "sourceUrl": "https://milco.group/syr-optom-kamensk-uralskij",
+     "verified": true
+    }
+   },
+   "contacts": {
+    "phones": [
+     "+78001001151"
+    ],
+    "emails": [
+     "kravtsov@milco.group",
+     "rop@milco.group",
+     "buh@milco.group",
+     "b.trade@milco.group"
+    ],
+    "address": "305000, г.Курск, ул.Ендовищенская, д.9, оф. 11"
+   },
+   "sources": [
+    "https://milco.group/syr-optom-kamensk-uralskij",
+    "https://milco.group/",
+    "https://milco.group/contacts"
+   ],
+   "score": 59,
+   "regionMatch": "yes",
+   "wholesale": {
+    "status": "unknown",
+    "quote": null,
+    "sourceUrl": null
+   },
+   "extra": {
+    "haccp": {
+     "value": "применение системы ХАССП",
+     "quote": "применению системы ХАССП, мы обеспечиваем стабильное высокое качество нашей продукции",
+     "sourceUrl": "https://milco.group/",
+     "verified": true
+    }
+   },
+   "docs": [
+    {
+     "key": "mercury",
+     "label": "ВСД в «Меркурии»",
+     "required": true,
+     "why": "Продукция животного происхождения: без ВСД товар не принять",
+     "found": false
+    },
+    {
+     "key": "declaration",
+     "label": "Декларация ТР ТС / ЕАЭС",
+     "required": true,
+     "why": "Подтверждает безопасность продукции по ТР ТС",
+     "found": false
+    },
+    {
+     "key": "honestSign",
+     "label": "«Честный знак»",
+     "required": true,
+     "why": "Молочная продукция подлежит маркировке",
+     "found": false
+    },
+    {
+     "key": "haccp",
+     "label": "ХАССП",
+     "required": false,
+     "why": "Желательно: производство по принципам ХАССП",
+     "found": true
+    },
+    {
+     "key": "edo",
+     "label": "ЭДО",
+     "required": false,
+     "why": "Сети (в том числе Сушкоф и Жизньмарт) работают через ЭДО",
+     "found": false
+    }
+   ],
+   "requisites": {
+    "inn": null,
+    "ogrn": null,
+    "sourceUrl": null
+   },
+   "pricePerKg": null,
+   "reason": "Имеет сертификаты и широкий ассортимент, доставляет в регион, но минимальный заказ слишком большой для 50 кг в неделю."
+  },
+  {
+   "name": "ChefChees",
+   "site": "chefchees.ru",
+   "summary": "Производитель уникальных фермерских сыров и продуктов от шефа с доставкой по России.",
+   "fields": {
+    "products": {
+     "value": "фермерские сыры",
+     "quote": "Изготавливаем авторские сыры, мясные деликатесы, свежий хлеб и не только — вручную, с заботой и вниманием к каждой детали.",
+     "sourceUrl": "https://chefchees.ru/",
+     "verified": true
+    }
+   },
+   "contacts": {
+    "phones": [
+     "+79126806879",
+     "+79222160005"
+    ],
+    "emails": [
+     "zakazcheeschef@yandex.ru",
+     "cheeschef@yandex.ru"
+    ],
+    "address": "г. Екатеринбург, Малышева 15 (вход рядом с аптекой)"
+   },
+   "sources": [
+    "https://chefchees.ru/",
+    "https://chefchees.ru/information"
+   ],
+   "score": 44,
+   "regionMatch": "yes",
+   "wholesale": {
+    "status": "yes",
+    "quote": "Купить оптом г. Екатеринбург, Малышева 15 (вход рядом с аптекой) Уникальные фермерские сыры и продукты от шефа",
+    "sourceUrl": "https://chefchees.ru/"
+   },
+   "extra": {},
+   "docs": [
+    {
+     "key": "mercury",
+     "label": "ВСД в «Меркурии»",
+     "required": true,
+     "why": "Продукция животного происхождения: без ВСД товар не принять",
+     "found": false
+    },
+    {
+     "key": "declaration",
+     "label": "Декларация ТР ТС / ЕАЭС",
+     "required": true,
+     "why": "Подтверждает безопасность продукции по ТР ТС",
+     "found": false
+    },
+    {
+     "key": "honestSign",
+     "label": "«Честный знак»",
+     "required": true,
+     "why": "Молочная продукция подлежит маркировке",
+     "found": false
+    },
+    {
+     "key": "haccp",
+     "label": "ХАССП",
+     "required": false,
+     "why": "Желательно: производство по принципам ХАССП",
+     "found": false
+    },
+    {
+     "key": "edo",
+     "label": "ЭДО",
+     "required": false,
+     "why": "Сети (в том числе Сушкоф и Жизньмарт) работают через ЭДО",
+     "found": false
+    }
+   ],
+   "requisites": {
+    "inn": null,
+    "ogrn": null,
+    "sourceUrl": null
+   },
+   "pricePerKg": null,
+   "reason": "Предлагает фермерские сыры и есть контакты, но отсутствует информация о цене, минимальном заказе, документах и доставке."
+  },
+  {
+   "name": "ИП глава КФХ Хаустов Н.С.",
+   "site": "syrodalie.ru",
+   "summary": "Производство и продажа натуральных сыров с собственного молочного завода в Краснодарском крае.",
+   "fields": {
+    "products": {
+     "value": "сыр сулугуни, сыр косичка, сыр нитка, копченый сыр, вытяжной сыр, сыр чечил, сливочное масло",
+     "quote": "У нас вы можете купить сыр оптом от производителя. Сыр сулугуми оптом от производителя, сыр косичка оптом от производителя, сыр нитка оптом, копченый сыр, вытяжной сыр оптом от производителя, сливочное масло оптом от производителя,",
+     "sourceUrl": "https://syrodalie.ru/",
+     "verified": true
+    }
+   },
+   "contacts": {
+    "phones": [
+     "+79897777798",
+     "+79186664630"
+    ],
+    "emails": [
+     "realizatsiyasyrov@mail.ru"
+    ],
+    "address": "Краснодарский край, р-н Тбилисский, Хутор Дальний"
+   },
+   "sources": [
+    "https://syrodalie.ru/",
+    "https://syrodalie.ru/contacts",
+    "https://syrodalie.ru/deklaracii-o-sootvetstvii",
+    "https://syrodalie.ru/about"
+   ],
+   "score": 42,
+   "regionMatch": "unknown",
+   "wholesale": {
+    "status": "yes",
+    "quote": "У нас вы можете купить сыр оптом от производителя. Сыр сулугуми оптом от производителя, сыр косичка оптом от производителя, сыр нитка оптом, копченый сыр, вытяжной сыр оптом от производителя, сливочное масло оптом от производителя,",
+    "sourceUrl": "https://syrodalie.ru/"
+   },
+   "extra": {},
+   "docs": [
+    {
+     "key": "mercury",
+     "label": "ВСД в «Меркурии»",
+     "required": true,
+     "why": "Продукция животного происхождения: без ВСД товар не принять",
+     "found": false
+    },
+    {
+     "key": "declaration",
+     "label": "Декларация ТР ТС / ЕАЭС",
+     "required": true,
+     "why": "Подтверждает безопасность продукции по ТР ТС",
+     "found": false
+    },
+    {
+     "key": "honestSign",
+     "label": "«Честный знак»",
+     "required": true,
+     "why": "Молочная продукция подлежит маркировке",
+     "found": false
+    },
+    {
+     "key": "haccp",
+     "label": "ХАССП",
+     "required": false,
+     "why": "Желательно: производство по принципам ХАССП",
+     "found": false
+    },
+    {
+     "key": "edo",
+     "label": "ЭДО",
+     "required": false,
+     "why": "Сети (в том числе Сушкоф и Жизньмарт) работают через ЭДО",
+     "found": false
+    }
+   ],
+   "requisites": {
+    "inn": "010101568597",
+    "ogrn": "319237500430412",
+    "sourceUrl": "https://syrodalie.ru/"
+   },
+   "pricePerKg": null,
+   "via": "ekaterinburg.tradedir.ru"
+  },
+  {
+   "name": "Роллстар",
+   "site": "rollstar.ru",
+   "summary": "Компания Роллстар предлагает доставку сетов и роллов, включая сырные блюда, в Свердловской области.",
+   "fields": {
+    "products": {
+     "value": "сырные роллы и пиццы с сыром",
+     "quote": "Новое 4 сыра с мандаринами ±553 г / 30 см 609 ₽ ... Сырная ±378 г / 30 см 609 ₽ ... Сырный краб 251 289 ₽ ... Ролл чеддер 239 289 ₽ ... Сырный Панко 294 359 ₽",
+     "sourceUrl": "https://rollstar.ru/tagil/syrnyj-syr",
+     "verified": true
+    }
+   },
+   "contacts": {
+    "phones": [],
+    "emails": [],
+    "address": null
+   },
+   "sources": [
+    "https://rollstar.ru/tagil/syrnyj-syr",
+    "https://rollstar.ru/"
+   ],
+   "score": 25,
+   "regionMatch": "local",
+   "wholesale": {
+    "status": "unknown",
+    "quote": null,
+    "sourceUrl": null
+   },
+   "extra": {},
+   "docs": [
+    {
+     "key": "mercury",
+     "label": "ВСД в «Меркурии»",
+     "required": true,
+     "why": "Продукция животного происхождения: без ВСД товар не принять",
+     "found": false
+    },
+    {
+     "key": "declaration",
+     "label": "Декларация ТР ТС / ЕАЭС",
+     "required": true,
+     "why": "Подтверждает безопасность продукции по ТР ТС",
+     "found": false
+    },
+    {
+     "key": "honestSign",
+     "label": "«Честный знак»",
+     "required": true,
+     "why": "Молочная продукция подлежит маркировке",
+     "found": false
+    },
+    {
+     "key": "haccp",
+     "label": "ХАССП",
+     "required": false,
+     "why": "Желательно: производство по принципам ХАССП",
+     "found": false
+    },
+    {
+     "key": "edo",
+     "label": "ЭДО",
+     "required": false,
+     "why": "Сети (в том числе Сушкоф и Жизньмарт) работают через ЭДО",
+     "found": false
+    }
+   ],
+   "requisites": {
+    "inn": null,
+    "ogrn": null,
+    "sourceUrl": null
+   },
+   "pricePerKg": null
+  }
+ ],
+ "skipped": [
+  {
+   "site": "ekb.fish-business.ru",
+   "why": "сайт не открылся"
+  },
+  {
+   "site": "ekaterinburg.gk-taurus.ru",
+   "why": "на сайте нет этого товара"
+  },
+  {
+   "site": "yopt.org",
+   "why": "справочник: взял компаний — 0"
+  },
+  {
+   "site": "svoefermerstvo.ru",
+   "why": "справочник: взял компаний — 0"
+  },
+  {
+   "site": "kamensk.pulscen.ru",
+   "why": "справочник не открылся"
+  },
+  {
+   "site": "ekaterinburg.tradedir.ru",
+   "why": "справочник: взял компаний — 1"
+  }
+ ],
+ "advice": {
+  "verdict": "Местный поставщик с подтверждённым оптом, минимальным заказом от 15 000 ₽ и бесплатной доставкой по Екатеринбургу от 2 000 ₽.",
+  "pick": "sobolevcheese.ru",
+  "flags": [
+   {
+    "site": "sobolevcheese.ru",
+    "text": "мин. заказ 15 000 ₽",
+    "tone": "warn"
+   },
+   {
+    "site": "sobolevcheese.ru",
+    "text": "бесплатная доставка по Екатеринбургу",
+    "tone": "good"
+   },
+   {
+    "site": "milco.group",
+    "text": "мин. 600 кг",
+    "tone": "warn"
+   },
+   {
+    "site": "rollstar.ru",
+    "text": "только роллы и пиццы",
+    "tone": "warn"
+   }
+  ],
+  "questions": [
+   {
+    "site": "sobolevcheese.ru",
+    "items": [
+     "Подтверждаете ли вы работу в Свердловской области?",
+     "Есть ли у вас документы и сертификаты на сыр?",
+     "Какие условия доставки и оплаты при заказе 50 кг в неделю?"
+    ]
+   },
+   {
+    "site": "ekaterinburg.sell-service.ru",
+    "items": [
+     "Какие цены и минимальные заказы на сыр?",
+     "Какие условия доставки и оплаты?",
+     "Работаете ли вы с ресторанами в Свердловской области?"
+    ]
+   },
+   {
+    "site": "nash-souz.ru",
+    "items": [
+     "Какие цены и минимальные заказы на сыр?",
+     "Какие условия доставки и оплаты?",
+     "Подтверждаете ли вы работу в Свердловской области?"
+    ]
+   }
+  ]
+ },
+ "savedAt": "2026-12-04"
+}

@@ -1,0 +1,10 @@
+# Caddy на VPS: положить в каталог импортируемых сайтов и перезагрузить Caddy
+suppliers.<ip-с-дефисами>.sslip.io {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3060 {
+		flush_interval -1
+		transport http {
+			read_timeout 10m
+		}
+	}
+}

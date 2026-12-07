@@ -1,0 +1,25 @@
+{
+  "name": "supplier-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-агент для поиска и сравнения поставщиков продуктов питания",
+  "scripts": {
+    "search": "tsx --env-file-if-exists=.env src/cli.ts",
+    "ui": "tsx --env-file-if-exists=.env src/server.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
